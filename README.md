@@ -1,6 +1,8 @@
 # Advanced DLL for Modding and Gameplay Fixes for RE4 UHD by Player7z
 
-# [DOWNLOAD THE FREE DLL](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/download/v0.3.4.5_Free/Player7z_DLL_v0.3.4.5_Free.rar)
+# [DOWNLOAD THE FREE DLL](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/latest)
+
+Open **Assets** on the release page and download `Player7z_DLL_v0.3.4.5_Free.rar`.
 
 **v0.3.4.5 Free RAR** · Resident Evil 4 UHD Steam 1.0.6 and 1.1.0 · Windows x86
 
@@ -19,7 +21,7 @@ Set your options in `Player7zDLL.ini`. The DLL applies them when the game starts
 ## Installation
 
 1. Close the game and back up your existing Player7z DLL and INI.
-2. Click **DOWNLOAD THE FREE DLL** at the top of this page. Extract the RAR and open `START_HERE.txt`.
+2. Click **DOWNLOAD THE FREE DLL** at the top of this page. Under **Assets**, download the Free RAR, then extract it and open `START_HERE.txt`.
 3. Copy `Bin32/xinput1_3.dll` beside the game's `bio4.exe`. Keep one Player7z proxy installed. If another mod uses that filename, consult `Proxy Names.txt` for the supported alternatives.
 4. Put `Player7zDLL.ini` beside the DLL. Keep your existing INI when upgrading to preserve your settings. The DLL backs up an older INI layout before migration and creates a default INI when one is absent.
 5. Merge the optional `BIO4` example files for the features you intend to use. Restart the game after changing the INI. With gameplay patches and Debug Stats enabled, press **F12** to check feature status.
