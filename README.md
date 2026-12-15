@@ -1,12 +1,14 @@
 # Player7z Advanced DLL for Resident Evil 4 UHD
 
-This is a modding and gameplay DLL for **Resident Evil 4 Ultimate HD Edition on Steam**. Load loose mod files, more memory allocations across many limits, and build ESL respawns, item-key locks, and cinematic events. The DLL also includes a death and checkpoint-retry counter, expanded menu controls, and fixes for pickups, enemy resources, the combat knife, and QTE input.
+# [⬇ DOWNLOAD THE FREE DLL](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/download/v0.3.4.5_Free/Player7z_DLL_v0.3.4.5_Free.rar)
 
-The current release is **v0.3.4.5** for **UHD 1.0.6 and 1.1.0 on Windows x86**. Configure features in `Player7zDLL.ini`. The DLL applies its patches in memory when the game starts.
+**v0.3.4.5 Free RAR** · Resident Evil 4 UHD Steam 1.0.6 and 1.1.0 · Windows x86
 
-**[Download the Free edition](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/latest)** · [Changelog](CHANGELOG.md) · [Installation](#installation) · [Features](#features-in-free-and-full) · [Full edition](#full-paid-edition)
+[Install or update](#installation) · [What's new](#whats-new-in-v0345) · [Changelog](CHANGELOG.md) · [Modding features](#features-in-free-and-full) · [Full edition](#full-paid-edition)
 
-This repository distributes the **Free** build. The **Full** edition is available separately.
+Load loose AEV, ESL, ITA, and other room files. Set up ESL spawns and checkpoint respawns, build item-key locks and cutscene triggers, and tune memory and resource limits for heavier mods. For players, the DLL adds a death and checkpoint-retry counter, keyboard menu controls, and fixes for pickups, enemy resources, the combat knife, and QTE input.
+
+Set your options in `Player7zDLL.ini`. The DLL applies them when the game starts. This repo hosts the **Free** downloads. The **Full** edition is available separately.
 
 ## What's new in v0.3.4.5
 
@@ -14,12 +16,10 @@ This repository distributes the **Free** build. The **Full** edition is availabl
 - **Individual Enemy Banks** selects enemy sound banks by the `emXX` filename. A lone edited XWB can borrow its matching original XSB. Room-specific overrides take priority over Global for that lookup.
 - Both switches default to **ON** in Free and Full. The separate **XWB-XSB Enemy Bank Limit** remains adjustable from **6 to 24** and defaults to **16**.
 
-The standalone audio fixes were confirmed in the scenarios tested. Both UHD versions passed offline DLL startup and ownership checks. Combined DLL gameplay and broader enemy coverage still need live checks.
-
 ## Installation
 
 1. Close the game and back up your existing Player7z DLL and INI.
-2. Download the Free RAR from **Assets** on the [latest release page](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/latest). Extract it and open `START_HERE.txt`.
+2. Click **DOWNLOAD THE FREE DLL** at the top of this page. Extract the RAR and open `START_HERE.txt`.
 3. Copy `Bin32/xinput1_3.dll` beside the game's `bio4.exe`. Keep one Player7z proxy installed. If another mod uses that filename, consult `Proxy Names.txt` for the supported alternatives.
 4. Put `Player7zDLL.ini` beside the DLL. Keep your existing INI when upgrading to preserve your settings. The DLL backs up an older INI layout before migration and creates a default INI when one is absent.
 5. Merge the optional `BIO4` example files for the features you intend to use. Restart the game after changing the INI. With gameplay patches and Debug Stats enabled, press **F12** to check feature status.
@@ -54,9 +54,9 @@ The standalone audio fixes were confirmed in the scenarios tested. Both UHD vers
 - **Default and numbered enemy banks.** `r103_00.ESL` can replace the default list. Additional lists use matching bank IDs, such as `r103_01.ESL` with numbered AEV and ITA bank 01. Banks `01` through `FF` can have gaps. Extra ESL banks support up to 256 authored placements from supported enemy families. The game's shared actor pool still governs simultaneous actors.
 - **AEV Type 04.** Use a room event to activate a specific group of dormant enemy placements. Separate groups can activate at different points in an encounter. Supported placements can apply authored speed and scale settings at spawn.
 - **Native Checkpoints.** Encounter activation, membership, and saved kills follow the matching checkpoint. Surviving actors are rebuilt from ESL definitions. Keep `BIO4/SideLoad/SaveState` with the matching game saves.
-- **AEV-ESL resource cache.** Retains reusable file bytes and decoded texture-pack data from supported preload requests. Auto starts at 96 MiB and follows Linked memory sizing. Manual accepts 0 to 256 MiB, with 0 disabling the cache. The game initializes its own resources from the cached bytes.
+- **AEV-ESL resource cache.** Retains reusable file bytes and decoded texture-pack data from supported preload requests. Auto starts at 96 MiB and follows Linked memory sizing. Manual accepts 0 to 256 MiB, with 0 disabling the cache. The game creates its own resources from the cached bytes when the room loads.
 - **Reload Native ESL.** Rereads native enemy placements from `BIO4/Etc` during room setup, including checkpoint retry. SideLoaded ESL overrides keep priority. Enabled by default.
-- **GUID ITA identity.** Keeps the native waiting number of qualifying GUID-spawned enemies available to AEV death conditions when matching spawn support is present.
+- **GUID ITA identity.** Keeps a GUID-spawned enemy's native waiting number available to AEV death conditions when matching GUID spawn support is present.
 
 [Watch the SideLoading and numbered-bank demonstration](https://www.youtube.com/watch?v=IotXEPQehxs)
 
@@ -73,7 +73,7 @@ The standalone audio fixes were confirmed in the scenarios tested. Both UHD vers
 | Feature | Purpose |
 | --- | --- |
 | **Memory Pools and Linked sizing** | Configure the main heap, player and weapon UDAS regions, vertex workspace, temporary asset buffer, and shared asset pool. At bundled asset sizes, Auto starts with 256 MiB main, 160 MiB shared, and 64 MiB temporary memory. Linked sizing adjusts the Auto room reserve and preload cache as main memory grows. Manual mode provides independent sizing. |
-| **Existing Memory Policy** | Override, Add, or Skip controls how Player7z handles a recognized existing heap expansion. The default is Override. |
+| **Existing Memory Policy** | Override, Add, or Skip controls how the DLL handles a recognized existing heap expansion. The default is Override. |
 | **Inventory and rendering** | Expand the inventory asset and weapon reservations and configure the native primitive buffer and palette handling. Both depend on Memory Pools. Legacy Extended Weights is an optional parser mode for deliberately authored assets. |
 | **Enemy Resources** | Manages distinct loaded enemy resources and cleanup. The default is 64 slots, configurable from 4 to 128. Multiple actors can share a resource. |
 | **Stage Reserve and Allocation Multiplier** | Control the minimum supported room-stage allocation and the scale of other intercepted file allocations. Auto stage reserve starts at 192 MiB. The multiplier defaults to 1. |
@@ -146,7 +146,7 @@ Build animated room mechanisms with ANM6, including playback controls, looping, 
 
 Start with `START_HERE.txt`, then open `Docs/INDEX.txt` or `Docs/Guides/DLL Tutorial.txt` in the archive. Component guides cover event fields, INI switches, room file paths, ownership, examples, and rollback.
 
-When reporting an issue, include the UHD version, Player7z version and edition, and steps to reproduce it. For room-specific issues, include the room ID, affected enemy or asset, and whether you used native files or SideLoading. Mention any standalone patches or other DLLs touching the same feature.
+When reporting an issue, include the UHD version, DLL version and edition, and steps to reproduce it. For room-specific issues, include the room ID, affected enemy or asset, and whether you used native files or SideLoading. Mention any standalone patches or other DLLs touching the same feature.
 
 ## Credits
 
