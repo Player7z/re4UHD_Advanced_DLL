@@ -1,4 +1,4 @@
-# Advanced DLL for Modding and Gameplay Fixes for RE4 UHD by Player7z
+# Resident Evil 4 UHD Advanced DLL for Modding and Gameplay Fixes
 
 # [DOWNLOAD THE FREE DLL](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/latest)
 
