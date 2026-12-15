@@ -32,7 +32,7 @@ Version dates follow the project changelog. Each heading links to its download.
 
 ### Changed
 
-- **Native Menu Controls v1.4** gives one confirmation per keyboard Action press in supported menus. The DLL recognizes matching standalone changes.
+- **Native Menu Controls v1.4** gives one confirmation per keyboard Action press in supported menus. The DLL recognizes matching menu edits already present in the EXE.
 
 ### Fixed
 
