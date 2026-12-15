@@ -29,7 +29,7 @@ Set your options in `Player7zDLL.ini`. The DLL applies them when the game starts
 ### Compatibility and saves
 
 - Use the Steam UHD **1.0.6** or **1.1.0** 32-bit executable. **re4_tweaks is optional.**
-- Give each overlapping feature one owner. If a standalone EXE patch already owns Missing Enemy Room Audio or Individual Enemy Banks, turn off its matching DLL option under `[FIXES]` or `[FileLoading]`.
+- If your EXE already modifies enemy room audio or enemy bank selection, turn off the matching DLL option under `[FIXES]` or `[FileLoading]`.
 - Custom events need their corresponding room files and assets. Keep your native saves and the matching SideLoad save folders together when changing a setup that uses persistence.
 
 ## A note from Player7z
@@ -148,7 +148,7 @@ Build animated room mechanisms with ANM6, including playback controls, looping, 
 
 Start with `START_HERE.txt`, then open `Docs/INDEX.txt` or `Docs/Guides/DLL Tutorial.txt` in the archive. Component guides cover event fields, INI switches, room file paths, ownership, examples, and rollback.
 
-When reporting an issue, include the UHD version, DLL version and edition, and steps to reproduce it. For room-specific issues, include the room ID, affected enemy or asset, and whether you used native files or SideLoading. Mention any standalone patches or other DLLs touching the same feature.
+When reporting an issue, include the UHD version, DLL version and edition, and steps to reproduce it. For room-specific issues, include the room ID, affected enemy or asset, and whether you used native files or SideLoading. Mention any other mods or EXE changes affecting the same feature.
 
 ## Credits
 
