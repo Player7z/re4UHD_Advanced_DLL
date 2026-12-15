@@ -1,6 +1,6 @@
 # Player7z Advanced DLL for Resident Evil 4 UHD
 
-Player7z is a modding toolkit for **Resident Evil 4 Ultimate HD Edition on Steam**. Load loose mod files, allocate more memory for larger rooms and assets, and build custom enemy encounters, item locks, and cinematic events. The DLL also includes a death and checkpoint-retry counter, expanded menu controls, and fixes for pickups, enemy resources, the combat knife, and QTE input.
+This is a modding and gameplay DLL for **Resident Evil 4 Ultimate HD Edition on Steam**. Load loose mod files, more memory allocations across many limits, and build ESL respawns, item-key locks, and cinematic events. The DLL also includes a death and checkpoint-retry counter, expanded menu controls, and fixes for pickups, enemy resources, the combat knife, and QTE input.
 
 The current release is **v0.3.4.5** for **UHD 1.0.6 and 1.1.0 on Windows x86**. Configure features in `Player7zDLL.ini`. The DLL applies its patches in memory when the game starts.
 
