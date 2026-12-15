@@ -1,6 +1,6 @@
 # Player7z Advanced DLL for Resident Evil 4 UHD
 
-# [⬇ DOWNLOAD THE FREE DLL](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/download/v0.3.4.5_Free/Player7z_DLL_v0.3.4.5_Free.rar)
+# [DOWNLOAD THE FREE DLL](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/download/v0.3.4.5_Free/Player7z_DLL_v0.3.4.5_Free.rar)
 
 **v0.3.4.5 Free RAR** · Resident Evil 4 UHD Steam 1.0.6 and 1.1.0 · Windows x86
 
