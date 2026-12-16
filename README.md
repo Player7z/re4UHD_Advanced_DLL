@@ -2,27 +2,32 @@
 
 # [DOWNLOAD THE FREE DLL](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/latest)
 
-Open **Assets** on the release page and download `Player7z_DLL_v0.3.4.5_Free.rar`.
+Open **Assets** on the release page and download `Player7z_DLL_v0.3.4.6_Free.rar`.
 
-**v0.3.4.5 Free RAR** · Resident Evil 4 UHD Steam 1.0.6 and 1.1.0 · Windows x86
+**v0.3.4.6 Free RAR** · Resident Evil 4 UHD Steam 1.0.6 and 1.1.0 · Windows x86
 
-[Install or update](#installation) · [What's new](#whats-new-in-v0345) · [Changelog](CHANGELOG.md) · [Modding features](#features-in-free-and-full) · [Full edition](#full-paid-edition)
+[Install or update](#installation) · [What's new](#whats-new-in-v0346) · [Changelog](CHANGELOG.md) · [Modding features](#features-in-free-and-full) · [Full edition](#full-paid-edition)
 
 Load loose AEV, ESL, ITA, and other room files. Set up ESL spawns and checkpoint respawns, build item-key locks and cutscene triggers, and tune memory and resource limits for heavier mods. For players, the DLL adds a death and checkpoint-retry counter, keyboard menu controls, and fixes for pickups, enemy resources, the combat knife, and QTE input.
 
 Set your options in `Player7zDLL.ini`. The DLL applies them when the game starts. This repo hosts the **Free** downloads. The **Full** edition is available separately.
 
-## What's new in v0.3.4.5
+## What's new in v0.3.4.6
 
-- **Missing Enemy Room Audio** restores missing room cues for Chainsaws, Garradors, and J.J.s using original game audio. Chainsaw attacks keep the male and female scream variants. Working local cues and repaired native or SideLoaded room audio keep priority.
-- **Individual Enemy Banks** selects enemy sound banks by the `emXX` filename. A lone edited XWB can borrow its matching original XSB. Room-specific overrides take priority over Global for that lookup.
-- Both switches default to **ON** in Free and Full. The separate **XWB-XSB Enemy Bank Limit** remains adjustable from **6 to 24** and defaults to **16**.
+- **Free:** ITA-AEV Pickup Links lets a marked item pickup enable matching events in the room's default AEV table. Enable it under `[Patches]`. It defaults to **OFF**.
+- **Free:** Room-specific Ashley control is available under `[No_Ashley]`. Replace the unused base-game room example `r777 = ON` with the room you want to configure.
+- The **CNS Values** switch now sits with its settings under `[CNSValues]`. Existing INIs keep their configured values when migrated.
+- F12 shows separate installation results for **Pause Menu Selection** and **Pause One Second Lock**.
+- Both Pause fixes now install when Windows loads the game at a different address.
+- **Remake Movement+Aim** handles the verified overlapping input and camera hooks in re4_tweaks 1.9.1.
+- **AEV Type 02 SFD Movies** preserves the re4_tweaks high-resolution Sofdec cleanup hook.
+- **Missing Enemy Room Audio** no longer creates `RoomAudio_Trace.log`.
 
 ## Installation
 
 1. Close the game and back up your existing Player7z DLL and INI.
 2. Click **DOWNLOAD THE FREE DLL** at the top of this page. Under **Assets**, download the Free RAR, then extract it and open `START_HERE.txt`.
-3. Copy `Bin32/xinput1_3.dll` beside the game's `bio4.exe`. Keep one Player7z proxy installed. If another mod uses that filename, consult `Proxy Names.txt` for the supported alternatives.
+3. Copy `Bin32/xinput1_3.dll` beside the game's `bio4.exe`. Keep one Player7z DLL installed. If another mod uses that filename, consult `DLL Names.txt` for the supported alternatives.
 4. Put `Player7zDLL.ini` beside the DLL. Keep your existing INI when upgrading to preserve your settings. The DLL backs up an older INI layout before migration and creates a default INI when one is absent.
 5. Merge the optional `BIO4` example files for the features you intend to use. Restart the game after changing the INI. With gameplay patches and Debug Stats enabled, press **F12** to check feature status.
 
@@ -141,7 +146,6 @@ Build animated room mechanisms with ANM6, including playback controls, looping, 
 ### Other Full features
 
 - **ITA-AEV Pickup Links** lets a marked item pickup activate linked events in the room's default AEV table. This option defaults to **OFF**.
-- **Room-specific Ashley follower control** lets you set follower behavior for individual rooms. Use the room-entry workflow in the feature guide.
 - **Full display controls** let you configure startup message visibility, duration, and appearance alongside the version-label controls.
 
 ## Documentation and reporting issues

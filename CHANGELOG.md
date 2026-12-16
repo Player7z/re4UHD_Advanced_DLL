@@ -3,6 +3,25 @@
 Release history for Player7z DLL Free on RE4 UHD Steam 1.0.6 and 1.1.0.
 Version dates follow the project changelog. Each heading links to its download.
 
+## [0.3.4.6](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/v0.3.4.6_Free) - 2026-12-17
+
+### Added
+
+- **Free:** ITA-AEV Pickup Links lets a marked item pickup enable matching events in the room's default AEV table. Enable it under `[Patches]`. It defaults to **OFF**.
+- **Free:** Room-specific Ashley control is available under `[No_Ashley]`. Replace the unused base-game room example `r777 = ON` with the room you want to configure.
+
+### Changed
+
+- The **CNS Values** switch now sits with its settings under `[CNSValues]`. Existing INIs keep their configured values when migrated.
+- F12 shows separate installation results for **Pause Menu Selection** and **Pause One Second Lock**.
+
+### Fixed
+
+- Both Pause fixes now install when Windows loads the game at a different address.
+- **Remake Movement+Aim** handles the verified overlapping input and camera hooks in re4_tweaks 1.9.1.
+- **AEV Type 02 SFD Movies** preserves the re4_tweaks high-resolution Sofdec cleanup hook.
+- **Missing Enemy Room Audio** no longer creates `RoomAudio_Trace.log`.
+
 ## [0.3.4.5](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/v0.3.4.5_Free) - 2026-12-15
 
 ### Added
