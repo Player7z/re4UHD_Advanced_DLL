@@ -16,7 +16,7 @@ Set your options in `Player7zDLL.ini`. The DLL applies them when the game starts
 
 - **F11 World Stats** shows the room, player coordinates, HP, and game version, with optional FPS. It previews for 10 seconds at startup. Press F11 to keep it open or hide it.
 - **F10 Enemy Freeze** toggles movement for supported enemies during gameplay.
-- **Enemy audio** fixes the r103 save crash that could occur with expanded enemy banks and groups the related settings under `[EnemyAudio]`.
+- **Enemy audio** fixes save crashes with expanded enemy banks and groups the related settings under `[EnemyAudio]`.
 - The version label defaults to white with a thin black outline. Existing INI settings carry over during migration.
 
 ## Installation
@@ -29,7 +29,7 @@ Set your options in `Player7zDLL.ini`. The DLL applies them when the game starts
 
 ### Companion downloads
 
-- [Enhanced Master ETM-ITM by Player7z](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/enhanced-master-etm-itm) is optional and highly recommended. The r103 demo requires it.
+- [Enhanced Master ETM-ITM by Player7z](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/enhanced-master-etm-itm) is optional and highly recommended.
 - [RE4 UHD EXE Options](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/exe-options) contains the original and 4 GB builds for Steam 1.0.6 and 1.1.0.
 
 ### Compatibility and saves

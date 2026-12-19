@@ -17,8 +17,8 @@ Version dates follow the project changelog. Each heading links to its download.
 
 ### Fixed
 
-- Expanded enemy audio capacity now uses a matching ARAM table. This fixes the r103 typewriter save failure that could occur with the crowded Saddler encounter. The DLL also repairs the recognized older 16-bank layout in memory and preserves its capacity.
-- Individual Enemy Banks reads the correct XSB header length and delegates matching stock pairs to the native loader.
+- Fixed save crashes that could occur with expanded enemy audio banks and improved compatibility with older expanded layouts.
+- Improved loading for stock and custom enemy audio banks.
 - UTF-8 BOM INIs preserve first-section switches and Unicode values during startup and migration.
 
 ## [0.3.4.6](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/v0.3.4.6_Free) - 2026-12-17
