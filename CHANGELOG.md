@@ -3,6 +3,24 @@
 Release history for Player7z DLL Free on RE4 UHD Steam 1.0.6 and 1.1.0.
 Version dates follow the project changelog. Each heading links to its download.
 
+## [0.3.4.7](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/v0.3.4.7_Free) - 2026-12-19
+
+### Added
+
+- **Free** includes F11 World Stats with a 10-second startup preview, a persistent toggle, and optional FPS and frame time.
+- **Free** includes F10 Enemy Freeze for supported enemies. It starts off and releases when you leave live gameplay or change rooms.
+
+### Changed
+
+- The bank limit, Individual Enemy Banks and Missing Enemy Room Audio are grouped under `[EnemyAudio]`. Pickup, loot and knife options sit together under `[Gameplay]`. INI migration carries over existing values and backs up the original file.
+- The title-screen version label defaults to white with a fixed thin black outline.
+
+### Fixed
+
+- Expanded enemy audio capacity now uses a matching ARAM table. This fixes the r103 typewriter save failure that could occur with the crowded Saddler encounter. The DLL also repairs the recognized older 16-bank layout in memory and preserves its capacity.
+- Individual Enemy Banks reads the correct XSB header length and delegates matching stock pairs to the native loader.
+- UTF-8 BOM INIs preserve first-section switches and Unicode values during startup and migration.
+
 ## [0.3.4.6](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/v0.3.4.6_Free) - 2026-12-17
 
 ### Added

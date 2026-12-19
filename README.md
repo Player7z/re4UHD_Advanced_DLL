@@ -2,26 +2,22 @@
 
 # [DOWNLOAD THE FREE DLL](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/latest)
 
-Open **Assets** on the release page and download `Player7z_DLL_v0.3.4.6_Free.rar`.
+Open **Assets** on the release page and download `Player7z_DLL_v0.3.4.7_Free.rar`.
 
-**v0.3.4.6 Free RAR** · Resident Evil 4 UHD Steam 1.0.6 and 1.1.0 · Windows x86
+**v0.3.4.7 Free RAR** · Resident Evil 4 UHD Steam 1.0.6 and 1.1.0 · Windows x86
 
-[Install or update](#installation) · [What's new](#whats-new-in-v0346) · [Changelog](CHANGELOG.md) · [Modding features](#features-in-free-and-full) · [Full edition](#full-paid-edition)
+[Install or update](#installation) · [What's new](#whats-new-in-v0347) · [Changelog](CHANGELOG.md) · [Modding features](#features-in-free-and-full) · [Full edition](#full-paid-edition)
 
 Load loose AEV, ESL, ITA, and other room files. Set up ESL spawns and checkpoint respawns, build item-key locks and cutscene triggers, and tune memory and resource limits for heavier mods. For players, the DLL adds a death and checkpoint-retry counter, keyboard menu controls, and fixes for pickups, enemy resources, the combat knife, and QTE input.
 
 Set your options in `Player7zDLL.ini`. The DLL applies them when the game starts. This repo hosts the **Free** downloads. The **Full** edition is available separately.
 
-## What's new in v0.3.4.6
+## What's new in v0.3.4.7
 
-- **Free:** ITA-AEV Pickup Links lets a marked item pickup enable matching events in the room's default AEV table. Enable it under `[Patches]`. It defaults to **OFF**.
-- **Free:** Room-specific Ashley control is available under `[No_Ashley]`. Replace the unused base-game room example `r777 = ON` with the room you want to configure.
-- The **CNS Values** switch now sits with its settings under `[CNSValues]`. Existing INIs keep their configured values when migrated.
-- F12 shows separate installation results for **Pause Menu Selection** and **Pause One Second Lock**.
-- Both Pause fixes now install when Windows loads the game at a different address.
-- **Remake Movement+Aim** handles the verified overlapping input and camera hooks in re4_tweaks 1.9.1.
-- **AEV Type 02 SFD Movies** preserves the re4_tweaks high-resolution Sofdec cleanup hook.
-- **Missing Enemy Room Audio** no longer creates `RoomAudio_Trace.log`.
+- **F11 World Stats** shows the room, player coordinates, HP, and game version, with optional FPS. It previews for 10 seconds at startup. Press F11 to keep it open or hide it.
+- **F10 Enemy Freeze** toggles movement for supported enemies during gameplay.
+- **Enemy audio** fixes the r103 save crash that could occur with expanded enemy banks and groups the related settings under `[EnemyAudio]`.
+- The version label defaults to white with a thin black outline. Existing INI settings carry over during migration.
 
 ## Installation
 
@@ -31,10 +27,15 @@ Set your options in `Player7zDLL.ini`. The DLL applies them when the game starts
 4. Put `Player7zDLL.ini` beside the DLL. Keep your existing INI when upgrading to preserve your settings. The DLL backs up an older INI layout before migration and creates a default INI when one is absent.
 5. Merge the optional `BIO4` example files for the features you intend to use. Restart the game after changing the INI. With gameplay patches and Debug Stats enabled, press **F12** to check feature status.
 
+### Companion downloads
+
+- [Enhanced Master ETM-ITM by Player7z](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/enhanced-master-etm-itm) is optional and highly recommended. The r103 demo requires it.
+- [RE4 UHD EXE Options](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/exe-options) contains the original and 4 GB builds for Steam 1.0.6 and 1.1.0.
+
 ### Compatibility and saves
 
 - Use the Steam UHD **1.0.6** or **1.1.0** 32-bit executable. **re4_tweaks is optional.**
-- If your EXE already modifies enemy room audio or enemy bank selection, turn off the matching DLL option under `[FIXES]` or `[FileLoading]`.
+- If your EXE already modifies enemy room audio or enemy bank selection, turn off the matching DLL option under `[EnemyAudio]`.
 - Custom events need their corresponding room files and assets. Keep your native saves and the matching SideLoad save folders together when changing a setup that uses persistence.
 
 ## A note from Player7z
