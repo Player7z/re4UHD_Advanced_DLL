@@ -1,4 +1,4 @@
-# Player7z Advanced DLL for Resident Evil 4 UHD
+# Advanced DLL for RE4 UHD 
 
 # [DOWNLOAD THE FREE DLL](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/latest)
 
