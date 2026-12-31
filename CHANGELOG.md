@@ -1,5 +1,28 @@
 # Changelog
 
+## [0.3.5.0 Full](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/v0.3.5.0_Full) - 2026-12-31
+
+### Full features now included in the free download
+
+If you're upgrading from v0.3.4.7 Free, the same download now includes these previously Full-only systems:
+
+- **Custom shops and item editing.** Flexible Wep-Item-Merchant and the WIM Tool let you create merchant profiles, edit offers and upgrades, and configure weapons, items, and inventories.
+- **Room object control.** AEV Type 0D ETS events can spawn, hide, show, toggle, or check supported objects.
+- **Breakable padlocks and chains.** Build custom locks with configurable strength, sounds, and linked events.
+- **Animated room mechanisms.** AEV Type 0F and the ANM Tool let you build SMD animations with loops, saved playback state, and supported collision, item, and event attachments.
+- **Startup quote customization.** Set the quote text and color in the INI.
+
+### What's new since v0.3.4.7
+
+- **Cameras and events.** Play room cameras and messages together, choose how long a shot stays up, and run linked events when it starts or ends. Control which lights and effects stay visible during a shot.
+- **Custom shops and starting equipment.** The updated WIM system supports conditional shop offers, rewards across rooms, and starting loadouts by difficulty. The included WIM editor can open older MER catalogues.
+- **Gameplay controls.** Use **F3** for Enemy Freeze and **F4** for Manual Checkpoint. Both keys are configurable. The update also adds Quickturn during supported QTEs and an optional Sprint QTE Lock.
+- **Enemy and weapon options.** Set U3 forms and HP, preserve the HP authored for Regenerators, control Verdugo teleport in custom rooms, and set starting upgrades and ammo on placed weapons.
+- **Room modding.** SideLoading improves numbered room banks and checkpoint handling. Breakable Padlocks & Chains has a new controller and improved sound handling.
+- **Room limits and settings.** The new CNS minimums give larger rooms more room for enemies, objects, and effects while preserving higher limits set by the room. Existing INI choices carry over when updating.
+- **Extra options for UHD 1.0.6.** Includes real-time messages and additional event, gameplay, and visual controls.
+- **Tools, guides, and examples.** Includes the compiled WIM and ANM tools, an updated showcase room, and guides for the new features.
+
 Release history for Player7z DLL Free on RE4 UHD Steam 1.0.6 and 1.1.0.
 Version dates follow the project changelog. Each heading links to its download.
 
