@@ -1,4 +1,4 @@
-# Advanced DLL for RE4 UHD 
+# Player7z Advanced DLL for Resident Evil 4 UHD
 
 # [DOWNLOAD THE FREE DLL](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/latest)
 
@@ -6,13 +6,13 @@ Open **Assets** on the release page and download `Player7z_DLL_v0.3.4.7_Free.rar
 
 **v0.3.4.7 Free RAR** · Resident Evil 4 UHD Steam 1.0.6 and 1.1.0 · Windows x86
 
-[Install or update](#installation) · [What's new](#whats-new-in-v0347) · [Changelog](CHANGELOG.md) · [Modding features](#features-in-free-and-full) · [Full edition](#full-paid-edition)
+[Install or update](#installation) · [What's new](#whats-new-in-v0347-free) · [Changelog](CHANGELOG.md) · [Free modding features](#features-in-free-and-full) · [Full edition](#full-paid-edition)
 
-Load loose AEV, ESL, ITA, and other room files. Set up ESL spawns and checkpoint respawns, build item-key locks and cutscene triggers, and tune memory and resource limits for heavier mods. For players, the DLL adds a death and checkpoint-retry counter, keyboard menu controls, and fixes for pickups, enemy resources, the combat knife, and QTE input.
+**Build custom rooms and encounters, or tune gameplay on Steam RE4 UHD.** SideLoad loose room assets, trigger enemy waves with AEV events, and carry encounter state across checkpoints. Player-facing options include keyboard menu controls, enemy audio fixes, and a death and restart counter.
 
-Set your options in `Player7zDLL.ini`. The DLL applies them when the game starts. This repo hosts the **Free** downloads. The **Full** edition is available separately.
+This repository distributes the **Free** edition. Configure features in `Player7zDLL.ini` and restart the game to apply changes. See the [Full edition overview](#full-paid-edition) for the separately distributed modding tools and systems.
 
-## What's new in v0.3.4.7
+## What's new in v0.3.4.7 Free
 
 - **F11 World Stats** shows the room, player coordinates, HP, and game version, with optional FPS. It previews for 10 seconds at startup. Press F11 to keep it open or hide it.
 - **F10 Enemy Freeze** toggles movement for supported enemies during gameplay.
@@ -116,7 +116,16 @@ Free shows its built-in *Advanced Modding DLL* quote for **13 seconds** and keep
 
 ## Full (paid) edition
 
-Full includes the shared features above and the systems below. These features belong to the separately distributed Full edition.
+Full includes the shared features above, plus tools for custom shops, room animations, object control, and breakable locks. Contact Player7z on Discord at `player7z` or through Patreon for Full access.
+
+### Full v0.3.5.0 preview
+
+- **Type 09 camera and MDT playback** runs the camera and text together in the main and numbered banks. Use `HM=FFFF` to follow a moving camera's timeline or choose a fixed hold.
+- **Flexible Wep-Item-Merchant v1.1** uses the WIM editor for custom shop profiles, conditional offers, item combinations, and new-game loadouts.
+- **Camera visibility** adds control over attached lights, effects, and EAR visibility, with a separate option for EARs after death.
+- **Gameplay and room controls** include Verdugo No Teleport, Sprint QTE Lock, labeled CNS minimums, and guarded options for UHD 1.0.6.
+
+The current Free download above is **v0.3.4.7**. The Full overview below also documents the earlier format for existing projects.
 
 ### AEV Type 0C — Flexible W-I-M System v1.0 and MER Tool
 
