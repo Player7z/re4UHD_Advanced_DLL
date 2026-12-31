@@ -1,28 +1,27 @@
 # Advanced DLL for RE4 UHD 
 
-# [DOWNLOAD THE FREE DLL](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/latest)
+## [DOWNLOAD THE FULL DLL — FREE](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/latest)
 
-Open **Assets** on the release page and download `Player7z_DLL_v0.3.4.7_Free.rar`.
+Open **Assets** and download `Player7z_DLL_v0.3.5.0_Full.rar`.
 
-**v0.3.4.7 Free RAR** · Resident Evil 4 UHD Steam 1.0.6 and 1.1.0 · Windows x86
+**v0.3.5.0 Full** · Resident Evil 4 UHD on Steam **1.0.6 and 1.1.0** · Windows x86
 
-[Install or update](#installation) · [What's new](#whats-new-in-v0347-free) · [Changelog](CHANGELOG.md) · [Free modding features](#features-in-free-and-full) · [Full edition](#full-paid-edition)
+[Install or update](#installation) · [What's new](#whats-new-in-v0350) · [Features](#features) · [Changelog](CHANGELOG.md)
 
-**Build custom rooms and encounters, or tune gameplay on Steam RE4 UHD.** SideLoad loose room assets, trigger enemy waves with AEV events, and carry encounter state across checkpoints. Player-facing options include keyboard menu controls, enemy audio fixes, and a death and restart counter.
+SideLoad room assets, design checkpoint-aware encounters, build custom shops and loadouts, and tune gameplay from one INI. The Full build is now a free download. The archive includes the compiled DLL, WIM and ANM tools, room examples, and guides.
 
-This repository distributes the **Free** edition. Configure features in `Player7zDLL.ini` and restart the game to apply changes. See the [Full edition overview](#full-paid-edition) for the separately distributed modding tools and systems.
+## What's new in v0.3.5.0
 
-## What's new in v0.3.4.7 Free
-
-- **F11 World Stats** shows the room, player coordinates, HP, and game version, with optional FPS. It previews for 10 seconds at startup. Press F11 to keep it open or hide it.
-- **F10 Enemy Freeze** toggles movement for supported enemies during gameplay.
-- **Enemy audio** fixes save crashes with expanded enemy banks and groups the related settings under `[EnemyAudio]`.
-- The version label defaults to white with a thin black outline. Existing INI settings carry over during migration.
+- **Cinematics and camera visibility.** Play CAM and MDT together, including in numbered banks. Follow a moving camera's timeline with `HM=FFFF`, enter a fixed hold, or chain events at camera start or finish. Configure attached lights, effects, and Guide EAR/EFF behavior.
+- **Custom merchants and loadouts.** Flexible Wep-Item-Merchant v1.1 adds conditional offers and cross-room rewards, difficulty-specific New Game loadouts, and a compiled WIM editor with undo and redo.
+- **In-game controls.** **F3** toggles Enemy Freeze and **F4** creates a manual checkpoint where supported. Both bindings are configurable. **F11** opens World Stats and **F12** opens diagnostics.
+- **Room and enemy options.** Set U3 form and HP in ESL, preserve authored Regenerator HP, control Verdugo teleport in custom rooms, and give placed weapons their own starting upgrades and ammo.
+- **Memory and gameplay.** Labeled CNS minimums preserve higher room values. Sprint QTE Lock, ITA-AEV Pickup Links, and guarded UHD 1.0.6 options are covered in the [full release notes](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/v0.3.5.0_Full).
 
 ## Installation
 
 1. Close the game and back up your existing Player7z DLL and INI.
-2. Click **DOWNLOAD THE FREE DLL** at the top of this page. Under **Assets**, download the Free RAR, then extract it and open `START_HERE.txt`.
+2. Open the latest release. Under **Assets**, download the Full RAR, then extract it and open `START_HERE.txt`.
 3. Copy `Bin32/xinput1_3.dll` beside the game's `bio4.exe`. Keep one Player7z DLL installed. If another mod uses that filename, consult `DLL Names.txt` for the supported alternatives.
 4. Put `Player7zDLL.ini` beside the DLL. Keep your existing INI when upgrading to preserve your settings. The DLL backs up an older INI layout before migration and creates a default INI when one is absent.
 5. Merge the optional `BIO4` example files for the features you intend to use. Restart the game after changing the INI. With gameplay patches and Debug Stats enabled, press **F12** to check feature status.
@@ -40,9 +39,9 @@ This repository distributes the **Free** edition. Configure features in `Player7
 
 ## A note from Player7z
 
-> This project took me a long time, all the resources used, tutorials created and tools + utilities that were created over the years allowed for this creation. I aimed for maximum quality to ensure the Companion DLL and Qingsheng DLL features in one place and more. This DLL not only allows for most of the stuff inside both Companion and Qingsheng but also comes with many new never-before-seen features. I wanted to share the Free edition with everyone. Full is the paid edition and includes the advanced features listed below. Thank you. If you would like to purchase Full, contact me on Discord at player7z or through Patreon.
+> This project took me a long time, all the resources used, tutorials created and tools + utilities that were created over the years allowed for this creation. I aimed for maximum quality to ensure the Companion DLL and Qingsheng DLL features in one place and more. This DLL not only allows for most of the stuff inside both Companion and Qingsheng but also comes with many new never-before-seen features. I wanted to share the Full build with everyone. Thank you.
 
-## Features in Free and Full
+## Features
 
 ### Raw Files First and SideLoading
 
@@ -74,7 +73,7 @@ This repository distributes the **Free** edition. Configure features in `Player7
 
 **Type 07 — Custom key and item locks.** Create a lock prompt in a trigger zone. The supported modes include manual item use, automatic inventory, direct item check, and keyless activation. Configure whether the key stays in the inventory and author separate feedback for locked and unlocked states. Messages, camera entries, and sounds can be set independently. Supported rooms save the unlock state by room and stable event index.
 
-**Type 09 — Cinematics and saved event continuity.** Create touch or check events with optional camera, MDT message, and sound, or use silent progression markers. Choose temporary or saved completion. A saved master event can restore related event states in its own room and bank without replaying the opening sequence. Type 09 requires Type 07 and supports compatible marked events in numbered SideLoading banks.
+**Type 09 — Cinematics and saved event continuity.** Create touch or check events with optional camera, MDT message, and sound, or use silent progression markers. Choose temporary or saved completion. A saved master event can restore related event states in its own room and bank without replaying the opening sequence. Type 09 requires Type 07 and supports compatible marked events in numbered SideLoading banks. CAM and MDT now play together, and dismissing the text early preserves the selected camera hold.
 
 ### Memory, inventory, rendering, and enemy resources
 
@@ -85,7 +84,7 @@ This repository distributes the **Free** edition. Configure features in `Player7
 | **Inventory and rendering** | Expand the inventory asset and weapon reservations and configure the native primitive buffer and palette handling. Both depend on Memory Pools. Legacy Extended Weights is an optional parser mode for deliberately authored assets. |
 | **Enemy Resources** | Manages distinct loaded enemy resources and cleanup. The default is 64 slots, configurable from 4 to 128. Multiple actors can share a resource. |
 | **Stage Reserve and Allocation Multiplier** | Control the minimum supported room-stage allocation and the scale of other intercepted file allocations. Auto stage reserve starts at 192 MiB. The multiplier defaults to 1. |
-| **CNS Values** | Set the supported allocation inputs for enemies, objects, effects, and other room systems. Use INI defaults where needed, force the supported values across rooms, or apply a multiplier to the selected values. The override switch defaults to OFF. |
+| **CNS Values** | Set the supported allocation inputs for enemies, objects, effects, and other room systems. Use scaled INI minimums, force the supported values across rooms, or carry over your existing setup. The shipped Full preset uses a 2× multiplier and preserves authored room counts above the configured minimums. |
 
 ### Enemy and room audio
 
@@ -112,40 +111,27 @@ The **Death Counter** displays deaths and manual checkpoint retries from the loa
 
 Press **F12** for feature status and recent events. **Page Up** and **Page Down** switch pages. On **Positions**, use **Ctrl+Home** to select an axis, **Ctrl+Page Up** or **Ctrl+Page Down** to adjust it, and **Ctrl+End** to save. Hold **Shift** for steps of ten.
 
-Free shows its built-in *Advanced Modding DLL* quote for **13 seconds** and keeps the built-in version label. Both stay active with the global gameplay patch switch off. Fonts, sizes, bold settings, and the label's color and placement are configurable.
+Full includes display settings for the startup quote and version label. See `Player7zDLL.ini` for the supported fonts, colors, opacity, and outline options.
 
-## Full (paid) edition
+## Shops, animated rooms, and object controls
 
-Full includes the shared features above, plus tools for custom shops, room animations, object control, and breakable locks. Contact Player7z on Discord at `player7z` or through Patreon for Full access.
+### AEV Type 0C — Flexible Wep-Item-Merchant v1.1
 
-### Full v0.3.5.0 preview
+Place a `WIM1` event to open a merchant profile. Set Buy offers, prices and quantities, service availability, and Tune Up rules. Conditional offers can respond to saved room flags, so an event in one room can unlock a reward in another.
 
-- **Type 09 camera and MDT playback** runs the camera and text together in the main and numbered banks. Use `HM=FFFF` to follow a moving camera's timeline or choose a fixed hold.
-- **Flexible Wep-Item-Merchant v1.1** uses the WIM editor for custom shop profiles, conditional offers, item combinations, and new-game loadouts.
-- **Camera visibility** adds control over attached lights, effects, and EAR visibility, with a separate option for EARs after death.
-- **Gameplay and room controls** include Verdugo No Teleport, Sprint QTE Lock, labeled CNS minimums, and guarded options for UHD 1.0.6.
-
-The current Free download above is **v0.3.4.7**. The Full overview below also documents the earlier format for existing projects.
-
-### AEV Type 0C — Flexible W-I-M System v1.0 and MER Tool
-
-Use a room event with the MER1 marker and a Merchant ID to open a selected merchant profile. A single `BIO4/SideLoad/Merchant/0000.MER` can hold multiple profiles. The event's AEV bank and Merchant ID are independent. In the supplied r103 example, two triggers in `0003.AEV` open profiles 10 and 20.
-
-- **Merchant profiles and Buy offers.** Enable Buy, Sell, and Tune Up per merchant. Set item order, initial native stock, quantities, prices, and the NEW marker.
-- **Weapons and Tune Up.** Define the starting upgrade levels and loaded ammunition for purchases. Set per-merchant upgrade limits and prices, plus global stat curves for supported weapons.
-- **Items, ammo, and attachments.** Configure supported item values, stack sizes, default pickup amounts, reserve-ammo priorities, and compatible stock or scope mappings.
-- **Inventory and Combine.** Edit supported case footprints and model fitting. Keep, add, or replace ordinary item recipes. Configure inventory and merchant appearances independently using supported models or texture assets.
-- **MER Tool.** Edit merchant profiles, stock, upgrade levels, and global definitions. Preview compatible textured models from your selected game folder. Native saved stock remains shared by item ID, and the game's restock rules apply.
+- **Weapons and items.** Configure supported weapon upgrades, loaded ammo and compatibility, attachment rules, item combinations, and inventory footprints and models.
+- **New Game loadouts.** Set starting equipment, ammo, and attaché case contents per difficulty.
+- **WIM Tool.** Edit and preview catalogues with undo and redo. Import older MER files and save as WIM. The game reads the catalogue from `BIO4/SideLoad/WepItemMerchant/0000.WIM`.
 
 ### AEV Type 0D — ETS Spawn and object control
 
 Use **Spawn**, **Hide**, **Show**, **Toggle**, or **Check** with supported native ETS objects. Spawn can defer construction until a trigger fires. Hide and Show handle the object's owned meshes, bodies, and supported collision while restoring captured position and HP. Check ties a deliberate interaction to a Room or Core MDT message. Author the required room assets for each object.
 
-### AEV Type 0D — Universal Padlocks and Chains v1.0
+### AEV Type 0D — Breakable Padlocks & Chains v1.1
 
-Author padlock and chain setups with the Type 0D event fields. Configure lock visuals, break behavior, feedback, and linked events using the current component guide.
+Author padlock and chain setups with the Type 0D event fields and LOK3 controller. Configure lock visuals, break behavior, sounds, and linked events with the included guide and example.
 
-[Watch the Universal Padlocks demonstration](https://www.youtube.com/watch?v=eaElKByo3Sg). The example uses an older lock configuration format.
+[Watch the padlocks demonstration](https://www.youtube.com/watch?v=eaElKByo3Sg). The example uses an older lock configuration format.
 
 ### AEV Type 0F — SMD Animations v1.9 and ANM Tool v3.0
 
@@ -153,10 +139,10 @@ Build animated room mechanisms with ANM6, including playback controls, looping, 
 
 [Animation demonstration](https://www.youtube.com/watch?v=tazRjY9NW9Q) · [Additional animation examples](https://www.youtube.com/watch?v=tI4Crn_jd5U)
 
-### Other Full features
+### More room and gameplay options
 
-- **ITA-AEV Pickup Links** lets a marked item pickup activate linked events in the room's default AEV table. This option defaults to **OFF**.
-- **Full display controls** let you configure startup message visibility, duration, and appearance alongside the version-label controls.
+- **ITA-AEV Pickup Links** connects marked pickups to events in the room's default AEV table. **ITA Weapon Pre-Upgrades** sets initial upgrades and ammo on placed weapons.
+- **UHD 1.0.6 Extra Patches** includes RE4 Message RealTime, event and room controls, and optional visual and gameplay settings. See the [release notes](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/v0.3.5.0_Full) for the full list and F12 for status.
 
 ## Documentation and reporting issues
 
