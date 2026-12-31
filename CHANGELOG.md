@@ -1,46 +1,5 @@
 # Changelog
 
-## [0.3.5.0 Full](https://github.com/Player7z/re4UHD_Advanced_DLL/releases/tag/v0.3.5.0_Full) - 2026-12-31
-
-The compiled Full build is now available as a free download.
-
-### Added
-
-- **Type 09 cinematic controls.** Use `TN` to run a linked event chain at camera start or finish. Eligible Type 04 spawners can activate immediately if the player is already inside the trigger. `HM=FFFF` adds automatic duration for moving cameras.
-- **Camera Playback-Visibility Controls v1.1-R.** Author camera-specific effects and attached-light settings. Keep Guide-linked EAR/EFF effects playing through supported shots and their return to gameplay. The separate Keep EARs Visible After Death switch starts off.
-- **Manual Checkpoint and configurable hotkeys.** Press **F4** to save a checkpoint where supported. Enemy Freeze now defaults to **F3**. Both keys are configurable, and the overlays show their bindings and status.
-- **ITA Weapon Pre-Upgrades.** Give placed weapons their own starting upgrades and ammo. Pick the default fill, an exact round count, an empty magazine, or an overfilled one without changing normal reload capacity.
-- **U3 Enemy Compatibility.** Set U3's starting or transition form and HP in ESL, including a second-to-final transformation at half the authored maximum HP.
-- **Regenerator HP Linked to ESL.** Keep authored current HP during Regenerator initialization.
-- **Verdugo No Teleport.** Toggle custom-room teleport suppression independently under `[FIXES]`. The original r221 teleport remains available.
-- **QTE controls.** Use Quickturn during supported QTEs. Sprint QTE Lock lets you hold Sprint or Shift to suppress a shared dodge while keeping the prompt active and retaining aim and shooting.
-- **Flexible Wep-Item-Merchant v1.1.** Add conditional merchant offers driven by saved room flags, including cross-room rewards, difficulty-specific New Game loadouts, and case-model rotation and scale controls. The compiled WIM Tool imports legacy MER catalogues and adds session undo and redo.
-- **Breakable Padlocks & Chains v1.1.** Add the LOK3 controller and a room example. Lock sounds prefer working local room cues and can fall back to stock audio.
-- **SideLoading v2.1-R.** Track default-bank encounters by room and validate numbered AEV and ITA entries independently. Native numbered event IDs reused in custom rooms continue to route to their native handlers.
-- **CNS and display options.** Apply INI Minimums keeps higher room-authored values while enforcing the configured floors. Quote Text Color lets Full users color the startup quote.
-- **Guides and examples.** Includes the updated showcase room, a CNS guide, and examples for camera chain timing, U3 forms and HP, ITA weapon presets, camera visibility, padlocks, and conditional merchant rewards.
-
-#### Extra options for UHD 1.0.6
-
-- **Event and room controls.** AEV-OSD, AEV Auto Type 05, AEV Option, AEV Timer, ETM Lever, and ETM Lever Timer.
-- **Gameplay and room fixes.** HP Display Without HID, Allow EMs to Climb AEV Ladders, Remove Random Drops, and Fix Crash r100 Before the Cutscene.
-- **Message and gameplay options.** RE4 Message RealTime v3, Rifle Keep Scope After Shooting, and Short Ladder Animation.
-- **Optional visual and gameplay settings.** No Laser, Remove Chainsaw Smoke, No 1998 Cutscene, Maximum Draw Distance (effects), Close Inventory with ESC, Infinite Parasite Lifetime, and Freeze Main Menu.
-- **Corpse Mode.** Choose Stock, Disappear, or Stay. Stock is the default.
-
-The Extra Patches master switch controls this 1.0.6 group. F12 reports the status of each option.
-
-### Changed
-
-- **Flexible Wep-Item-Merchant v1.1** includes the WIM editor and examples for custom shop offers, conditional shops, item combinations, and new-game loadouts. The INI migrates the former feature key and retains explicit choices.
-- **Camera Playback-Visibility Controls v1.1-R** is under `[Patches]`. The separate Keep EARs Visible After Death option defaults off.
-- **CNS minimums** use labeled values and a 2× multiplier. Higher values authored for a room are preserved.
-- **Fresh INI defaults** enable Sprint QTE Lock, ITA-AEV Pickup Links, and RE4 Message RealTime. Message RealTime is available on UHD 1.0.6.
-
-### Fixed
-
-- **AEV Type 09 Cinematic Continuity** plays CAM and MDT together. `HM=FFFF` follows a moving camera's timeline, `HM=0000` keeps the 90-tick default, and fixed holds still work. Dismissing an MDT message early preserves the selected camera hold.
-
 Release history for Player7z DLL Free on RE4 UHD Steam 1.0.6 and 1.1.0.
 Version dates follow the project changelog. Each heading links to its download.
 
