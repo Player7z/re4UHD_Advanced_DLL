@@ -4,12 +4,12 @@
 
 Open **Assets** and download `Player7z_DLL_v0.3.5.0_Full.rar`.
 
+### Modding tools and resources
+
+- [**RE4 UHD Modding Hub**](https://github.com/YEMENI-modder/RE4UhdModdingHub) collects more tools, tutorials, and research for RE4 UHD.
+- [**Re4QuadRemake**](https://github.com/YEMENI-modder/Re4QuadRemake) is the recommended 3D room editor for the DLL workflow. It supports AEV, ESL, ITA, and ETS editing, including supported AEV, ITA, CAM, and ANM extensions.
+
 **v0.3.5.0 Full** · Resident Evil 4 UHD on Steam **1.0.6 and 1.1.0** · Windows x86
-
-**Modding resources:**
-
-- [RE4 UHD Modding Hub](https://github.com/YEMENI-modder/RE4UhdModdingHub) — guides, tools, and more modding resources.
-- [Re4QuadRemake](https://github.com/YEMENI-modder/Re4QuadRemake) — recommended room editor for modding with the DLL.
 
 [Install or update](#installation) · [What's new](#whats-new-in-v0350) · [Features](#features) · [Changelog](CHANGELOG.md)
 
